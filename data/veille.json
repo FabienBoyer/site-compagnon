@@ -1,14 +1,37 @@
 {
-  "last_update": "2026-11-01T09:28:39",
+  "last_update": "2026-11-29T10:55:41",
   "sources": [
+    "@testingcatalog",
+    "@MIKL_Bertrand",
+    "@prim_edu_num",
+    "@HowToPrompt__",
+    "@icarebyeric",
+    "@TirotG",
+    "@yannhoury",
+    "@fermatslibrary",
+    "@cafepedagogique",
+    "@NateJoseph19",
+    "@franceinfo",
+    "@mathladyhazel",
+    "@bkdgiffug",
+    "@ModuloHaine",
+    "@canope_DThdf",
+    "@danysvnt",
+    "@outilstice",
+    "@liweimao",
+    "@CyniqueDeGauche",
+    "@Nico_GMI",
+    "@Eduscol",
+    "@sophiaefrance",
+    "@hkettlemaths",
+    "@GabLattanzio",
+    "@unusual_whales",
+    "@Berlekamper",
+    "@PhilRoederer",
     "@Col_Gate_ML",
     "@AYi_AInotes",
     "@ValerioCapraro",
-    "@unusual_whales",
     "@abakcus",
-    "@CyniqueDeGauche",
-    "@TirotG",
-    "@sophiaefrance",
     "@alexandreb68313",
     "Une IA par jour",
     "Mathix (A. Durand)",
@@ -19,11 +42,8 @@
     "Outils Tice",
     "PuzzleGenio",
     "Google",
-    "@outilstice",
     "@pbeyssac",
     "@nsi_xyz",
-    "@cafepedagogique",
-    "@MIKL_Bertrand",
     "@Fabien_Mikol",
     "@matthieu_lahaye",
     "@triztan_xx",
@@ -33,6 +53,339 @@
     "@BrendanNyhan"
   ],
   "articles": [
+    {
+      "title": "Les flashcards de Gemini Notebook passent à la répétition espacée",
+      "link": "https://x.com/testingcatalog/status/2126690558529732890",
+      "date": "2026-11-28T14:51:55.000Z",
+      "source": "@testingcatalog",
+      "summary": "Google prépare une évolution des flashcards de Gemini Notebook vers la répétition espacée, technique qui consiste à revoir une information à intervalles croissants plutôt qu'en une seule session de révision.",
+      "categorie": "Modèle & technique",
+      "niveau": "lycée"
+    },
+    {
+      "title": "Créer des capsules audio de modelage cognitif avec l'IA",
+      "link": "https://x.com/MIKL_Bertrand/status/2126362147609272527",
+      "date": "2026-11-27T17:06:56.000Z",
+      "source": "@MIKL_Bertrand",
+      "summary": "Mickaël Bertrand propose d'utiliser l'IA pour rendre le raisonnement audible : des capsules audio qui explicitent la démarche au lieu de livrer le résultat. L'article fournit un exemple à écouter et un prompt à télécharger.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Une bataille navale robotique et mathématique, séquence clé en main",
+      "link": "https://x.com/prim_edu_num/status/2126257328852713724",
+      "date": "2026-11-27T10:10:25.000Z",
+      "source": "@prim_edu_num",
+      "summary": "Primabord publie une séquence prête à l'emploi qui associe programmation et mathématiques autour d'une bataille navale robotique, en travaillant le codage et le repérage dans un cadre ludique.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Learn Your Way reconstruit dynamiquement un manuel autour de l'élève",
+      "link": "https://x.com/HowToPrompt__/status/2125895393414160647",
+      "date": "2026-11-26T10:12:13.000Z",
+      "source": "@HowToPrompt__",
+      "summary": "Google a bâti sur LearnLM et Gemini un système qui prend n'importe quel manuel au format PDF et le réorganise dynamiquement selon le profil de l'élève, remettant en question la forme même du manuel statique.",
+      "categorie": "Modèle & technique",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Un jeu de conjugaison codé avec l'IA pour les tablettes de la classe, et ses pièges",
+      "link": "https://x.com/icarebyeric/status/2125847362438361312",
+      "date": "2026-11-26T07:01:22.000Z",
+      "source": "@icarebyeric",
+      "summary": "Un professeur des écoles raconte avoir construit en un samedi après-midi, avec un assistant de code, un jeu de conjugaison pour les tablettes de sa classe de CM2, calqué sur la pratique de classe. Il détaille surtout les trois pièges qu'il n'avait pas anticipés.",
+      "categorie": "Outil",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Une vidéo pédagogique ne suffit pas : c'est l'activité qu'elle suscite qui compte",
+      "link": "https://x.com/TirotG/status/2125700788127498281",
+      "date": "2026-11-25T21:18:56.000Z",
+      "source": "@TirotG",
+      "summary": "Corinne Ramillon, professeure à la Haute École pédagogique du Valais, rappelle dans un article récent qu'une vidéo, même bien conçue, ne produit pas d'apprentissage par elle-même : ce qui compte est l'activité qu'elle déclenche avant, pendant et après.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Scénarisation.eu permet désormais de partager et coécrire un scénario pédagogique",
+      "link": "https://x.com/yannhoury/status/2125557891465879918",
+      "date": "2026-11-25T11:51:06.000Z",
+      "source": "@yannhoury",
+      "summary": "Le site Scénarisation.eu ajoute le partage et la collaboration en temps réel sur un scénario pédagogique, à la manière d'un document partagé, en plus d'une refonte de son interface.",
+      "categorie": "Outil",
+      "niveau": "hors classe"
+    },
+    {
+      "title": "Tout rectangle tracé sur un pavé numérique donne un nombre divisible par 11",
+      "link": "https://x.com/fermatslibrary/status/2124543639372419298",
+      "date": "2026-11-22T16:40:50.000Z",
+      "source": "@fermatslibrary",
+      "summary": "En lisant les quatre coins de n'importe quel rectangle formé sur le pavé numérique d'une calculatrice, on obtient toujours un nombre divisible par onze. La propriété se généralise aux parallélogrammes.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Développer le lexique mathématique en dispositif ULIS",
+      "link": "https://x.com/cafepedagogique/status/2123454851635986665",
+      "date": "2026-11-19T16:34:23.000Z",
+      "source": "@cafepedagogique",
+      "summary": "Claire Lommé, enseignante de mathématiques et coordonnatrice d'ULIS, rend compte d'une séance où le vocabulaire est travaillé de façon vivante et collective plutôt que par listes à mémoriser.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Une séance de 4e pour prendre conscience des stéréotypes sexistes des IA",
+      "link": "https://x.com/cafepedagogique/status/2123452954959036557",
+      "date": "2026-11-19T16:26:50.000Z",
+      "source": "@cafepedagogique",
+      "summary": "Stéphanie Bernier, Aurélie Marçais et Nathalie Labarre décrivent une séance menée en quatrième qui fait observer aux élèves les stéréotypes de genre que les IA véhiculent sur les métiers.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Un livre gratuit sur les principes scientifiques de l'enseignement des mathématiques",
+      "link": "https://x.com/NateJoseph19/status/2123397545032630362",
+      "date": "2026-11-19T12:46:40.000Z",
+      "source": "@NateJoseph19",
+      "summary": "Après quatre ans de travail, Nate Joseph publie The Scientific Principles of Math Instruction, disponible gratuitement en téléchargement. L'ouvrage rassemble les résultats de recherche applicables à l'enseignement des mathématiques.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "En Estonie, tous les lycéens ont accès à une version sur mesure de ChatGPT",
+      "link": "https://x.com/franceinfo/status/2123345420994633935",
+      "date": "2026-11-19T09:19:32.000Z",
+      "source": "@franceinfo",
+      "summary": "Depuis la rentrée, les lycéens estoniens disposent d'une version sur mesure de ChatGPT, utilisable pour les devoirs à la maison comme pour les contrôles. Plutôt que d'interdire l'IA, le gouvernement a choisi d'en faire un outil scolaire assumé.",
+      "categorie": "Institutionnel",
+      "niveau": "lycée"
+    },
+    {
+      "title": "Dialoguer avec Jules César : une fiction vraisemblable n'est pas une preuve",
+      "link": "https://x.com/MIKL_Bertrand/status/2123101604375122143",
+      "date": "2026-11-18T17:10:42.000Z",
+      "source": "@MIKL_Bertrand",
+      "summary": "L'application Parlova propose de converser avec des personnages historiques grâce à l'IA. Mickaël Bertrand pointe la difficulté de fond : quand César répond sur ses intentions, rien ne distingue ce que les sources attestent de ce que le modèle imagine.",
+      "categorie": "Cadre & éthique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Cent vingt-cinq manuels de mathématiques en accès libre",
+      "link": "https://x.com/mathladyhazel/status/2122916809762541783",
+      "date": "2026-11-18T04:56:23.000Z",
+      "source": "@mathladyhazel",
+      "summary": "Une liste rassemble cent vingt-cinq manuels de mathématiques écrits par les enseignants-chercheurs qui donnent les cours correspondants et déposés sur leurs pages universitaires, de l'algèbre du secondaire à l'analyse de niveau master. Sans inscription ni paywall.",
+      "categorie": "Outil",
+      "niveau": "lycée"
+    },
+    {
+      "title": "Des laboratoires de sciences directement intégrés au navigateur",
+      "link": "https://x.com/bkdgiffug/status/2122867385032118709",
+      "date": "2026-11-18T01:40:00.000Z",
+      "source": "@bkdgiffug",
+      "summary": "Un site rassemble des laboratoires virtuels de physique, chimie, biologie, mathématiques et géographie fonctionnant entièrement dans le navigateur : circuits électriques, courbes de niveau en trois dimensions, circulation atmosphérique, cycles naturels.",
+      "categorie": "Outil",
+      "niveau": "collège"
+    },
+    {
+      "title": "Des élèves dictent à ChatGPT parce qu'il ne comprend pas ce qu'ils écrivent",
+      "link": "https://x.com/ModuloHaine/status/2122758092379365538",
+      "date": "2026-11-17T18:25:42.000Z",
+      "source": "@ModuloHaine",
+      "summary": "Un enseignant rapporte que la plupart de ses élèves envoient des messages vocaux à ChatGPT, l'outil ne parvenant pas à interpréter ce qu'ils écrivent. Le constat dit autant sur la maîtrise de l'écrit que sur l'outil.",
+      "categorie": "Réflexion",
+      "niveau": "collège"
+    },
+    {
+      "title": "QuickRDV simplifie l'organisation des réunions parents-professeurs",
+      "link": "https://x.com/cafepedagogique/status/2122732834150580650",
+      "date": "2026-11-17T16:45:20.000Z",
+      "source": "@cafepedagogique",
+      "summary": "Arnaud Durand a développé QuickRDV, un outil destiné à faciliter la prise de rendez-vous et l'organisation des réunions entre parents et professeurs.",
+      "categorie": "Outil",
+      "niveau": "hors classe"
+    },
+    {
+      "title": "Canopé publie un dossier complet sur l'enseignement avec les IA génératives",
+      "link": "https://x.com/canope_DThdf/status/2122605452450013496",
+      "date": "2026-11-17T08:19:10.000Z",
+      "source": "@canope_DThdf",
+      "summary": "Réseau Canopé Hauts-de-France met en ligne un dossier structuré en quatre chapitres progressifs, six parcours d'activités, des séquences pédagogiques clés en main et un quiz d'autoévaluation.",
+      "categorie": "Institutionnel",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Terence Tao explique pourquoi il ne demande jamais la démonstration d'un seul coup",
+      "link": "https://x.com/danysvnt/status/2122317787058049513",
+      "date": "2026-11-16T13:16:05.000Z",
+      "source": "@danysvnt",
+      "summary": "Lors d'un atelier consacré à son propre outil mathématique assisté par IA, Terence Tao explique en moins d'une minute sa façon de travailler : il refuse de faire produire la démonstration en une seule fois, parce que cela n'apprend presque rien.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Illustrae, des illustrations scientifiques claires pour les cours",
+      "link": "https://x.com/outilstice/status/2121229667206144080",
+      "date": "2026-11-13T13:12:17.000Z",
+      "source": "@outilstice",
+      "summary": "Illustrae propose une approche spécialisée pour produire des illustrations scientifiques lisibles, utilisables en sciences de la vie et de la Terre, en physique-chimie et en mathématiques.",
+      "categorie": "Outil",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Un bon séquençage rend le tutoriel inutile pour deux élèves sur trois",
+      "link": "https://x.com/liweimao/status/2120674443185758267",
+      "date": "2026-11-12T00:26:02.000Z",
+      "source": "@liweimao",
+      "summary": "Une analyse portant sur 1,1 million de réponses de près de 2 700 enfants au fil de 331 leçons conclut que, lorsque la progression est bien séquencée, deux tiers des élèves n'ont pas besoin du tutoriel d'accompagnement.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Auto-Multiple Choice en usage avancé, de la création du QCM à la heatmap",
+      "link": "https://x.com/CyniqueDeGauche/status/2120618239076258084",
+      "date": "2026-11-11T20:42:42.000Z",
+      "source": "@CyniqueDeGauche",
+      "summary": "Yves Combe détaille son organisation autour d'Auto-Multiple Choice, depuis la création du questionnaire à choix multiples jusqu'à la génération d'une carte de chaleur des résultats, qui donne une lecture immédiate des items ratés.",
+      "categorie": "Outil",
+      "niveau": "lycée"
+    },
+    {
+      "title": "L'Assistant IA, une intelligence artificielle souveraine pour les agents de l'État",
+      "link": "https://x.com/prim_edu_num/status/2120089601050112274",
+      "date": "2026-11-10T09:42:04.000Z",
+      "source": "@prim_edu_num",
+      "summary": "Primabord présente l'Assistant IA, plateforme souveraine mise à disposition des agents de l'État. Elle offre une alternative hébergée en France aux assistants commerciaux, ce qui change la donne pour le traitement des données scolaires.",
+      "categorie": "Institutionnel",
+      "niveau": "hors classe"
+    },
+    {
+      "title": "Comprendre l'IA sans ordinateur : des activités débranchées",
+      "link": "https://x.com/Nico_GMI/status/2120070801957306669",
+      "date": "2026-11-10T08:27:22.000Z",
+      "source": "@Nico_GMI",
+      "summary": "Un ensemble d'activités débranchées, menées au papier, au crayon et aux dés, permet de saisir comment une IA apprend, génère du texte et classe des données, et d'où viennent ses biais.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Éduscol publie des ressources sur l'accessibilité des apprentissages en mathématiques",
+      "link": "https://x.com/Eduscol/status/2119777041440534578",
+      "date": "2026-11-09T13:00:04.000Z",
+      "source": "@Eduscol",
+      "summary": "Éduscol met à disposition des professeurs des outils et des ressources pour concevoir des situations d'apprentissage et d'évaluation accessibles en mathématiques.",
+      "categorie": "Institutionnel",
+      "niveau": "collège"
+    },
+    {
+      "title": "Pourquoi apprendre quand tout semble accessible en un clic",
+      "link": "https://x.com/sophiaefrance/status/2119667571012063661",
+      "date": "2026-11-09T05:45:05.000Z",
+      "source": "@sophiaefrance",
+      "summary": "Le dossier de Sciences Humaines explore les défis que l'IA pose à l'école : la motivation, le sens des apprentissages et ce qui justifie encore l'effort quand l'information est immédiatement disponible.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Les fiches de la DRANE d'Aix-Marseille sur l'IA comme assistant pédagogique",
+      "link": "https://x.com/Nico_GMI/status/2119345703197811179",
+      "date": "2026-11-08T08:26:05.000Z",
+      "source": "@Nico_GMI",
+      "summary": "La délégation régionale au numérique éducatif d'Aix-Marseille publie des fiches consacrées à l'usage de l'IA comme assistant pédagogique, notamment pour adapter un texte à différents profils d'élèves, avec des exemples de prompts.",
+      "categorie": "Institutionnel",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Une base d'annales de mathématiques avec corrigés et vidéos",
+      "link": "https://x.com/hkettlemaths/status/2118606392198152478",
+      "date": "2026-11-06T07:28:20.000Z",
+      "source": "@hkettlemaths",
+      "summary": "Un professeur a construit un site rassemblant des sujets d'examen de mathématiques avec leurs corrigés officiels et, quand il les a filmées, les vidéos de résolution. Les élèves ont demandé à pouvoir écrire directement dessus.",
+      "categorie": "Outil",
+      "niveau": "lycée"
+    },
+    {
+      "title": "BookTranslator traduit un document entier en conservant la mise en page",
+      "link": "https://x.com/outilstice/status/2118392218322923992",
+      "date": "2026-11-05T17:17:17.000Z",
+      "source": "@outilstice",
+      "summary": "Pour accueillir une famille allophone, préparer un document bilingue ou traduire un PDF complet, BookTranslator conserve la mise en page d'origine, ce qui évite de refaire le document après traduction.",
+      "categorie": "Outil",
+      "niveau": "hors classe"
+    },
+    {
+      "title": "Adapter un support pour un élève DYS sans appauvrir le cours",
+      "link": "https://x.com/outilstice/status/2118387187066474708",
+      "date": "2026-11-05T16:57:17.000Z",
+      "source": "@outilstice",
+      "summary": "Un guide propose des pistes concrètes pour adapter un support à un élève dyslexique ou dyspraxique à l'aide de l'IA, tout en maintenant le niveau d'exigence du cours et en traitant la question des données personnelles.",
+      "categorie": "Outil",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Un jeu des sept familles pour découvrir l'IA en classe",
+      "link": "https://x.com/Nico_GMI/status/2117898004531184117",
+      "date": "2026-11-04T08:33:27.000Z",
+      "source": "@Nico_GMI",
+      "summary": "Le learning lab de l'université d'Orléans a adapté un jeu des sept familles pour démystifier l'intelligence artificielle. Collaboratif et imprimable, il convient au collège comme au lycée pour introduire le sujet.",
+      "categorie": "Pratique pédagogique",
+      "niveau": "collège"
+    },
+    {
+      "title": "Un enseignant remplace ses brochures par un site, des jeux et un feedback automatisé",
+      "link": "https://x.com/GabLattanzio/status/2117722436456374502",
+      "date": "2026-11-03T20:55:48.000Z",
+      "source": "@GabLattanzio",
+      "summary": "Gabriel Lattanzio décrit son basculement complet : documents et exercices imprimés abandonnés au profit d'un site accessible en application, de présentations interactives utilisées en direct, de jeux pédagogiques et d'un retour automatisé sur les devoirs rendus.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Google couperait Search aux écoles qui refusent ses fonctions IA",
+      "link": "https://x.com/unusual_whales/status/2117664602787922268",
+      "date": "2026-11-03T17:06:00.000Z",
+      "source": "@unusual_whales",
+      "summary": "D'après le New York Times, les établissements scolaires ne peuvent pas désactiver seuls les AI Overviews ni le mode IA de Google. Refuser ces fonctions entraînerait la perte complète de l'accès à Search. Information à recouper directement à la source.",
+      "categorie": "Cadre & éthique",
+      "niveau": "hors classe"
+    },
+    {
+      "title": "Huit de moyenne à l'évaluation de rentrée : enseigner sans les prérequis",
+      "link": "https://x.com/Berlekamper/status/2117300944073314418",
+      "date": "2026-11-02T17:00:57.000Z",
+      "source": "@Berlekamper",
+      "summary": "Un professeur de mathématiques publie la moyenne de son évaluation de retour de vacances en troisième, 8,2 sur 20, et formule le problème de fond : il est très difficile d'enseigner des notions à des élèves qui n'ont pas acquis le niveau de cinquième.",
+      "categorie": "Réflexion",
+      "niveau": "collège"
+    },
+    {
+      "title": "Un module Magistère de deux heures sur l'IA utilisable dès le cycle 3",
+      "link": "https://x.com/Nico_GMI/status/2117171712466862325",
+      "date": "2026-11-02T08:27:26.000Z",
+      "source": "@Nico_GMI",
+      "summary": "Un module Magistère de deux heures propose des activités prêtes pour la classe, exploitables dès le cycle trois. Il explique comment une intelligence artificielle apprend et quels enjeux cela soulève.",
+      "categorie": "Institutionnel",
+      "niveau": "collège"
+    },
+    {
+      "title": "Ce que PIRLS, TIMSS et PISA apprennent au-delà des classements",
+      "link": "https://x.com/PhilRoederer/status/2116828856426320267",
+      "date": "2026-11-01T09:45:02.000Z",
+      "source": "@PhilRoederer",
+      "summary": "Dans une note pour Terra Nova, Daniel Bloch interroge les leviers réels du progrès scolaire que révèlent les comparaisons internationales : effectifs, temps d'enseignement, formation et pratiques de classe.",
+      "categorie": "Réflexion",
+      "niveau": "transversal"
+    },
+    {
+      "title": "Pix propose des parcours IA de 30 à 45 minutes pour la classe",
+      "link": "https://x.com/Nico_GMI/status/2116809065401892910",
+      "date": "2026-11-01T08:26:24.000Z",
+      "source": "@Nico_GMI",
+      "summary": "Pix a publié des parcours consacrés à l'intelligence artificielle, d'une durée de trente à quarante-cinq minutes chacun, qu'un enseignant peut proposer directement à sa classe. Ils portent sur le prompting, les hallucinations, les biais et les deepfakes.",
+      "categorie": "Institutionnel",
+      "niveau": "transversal"
+    },
     {
       "title": "Test de fiabilité des IA pour calculatrices Python",
       "link": "https://x.com/Col_Gate_ML/status/2116214558142431331",
