@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/qui-paie-laddition-et-qui-decide",
+      "link": "https://www.uneiaparjour.fr/qui-paie-laddition-et-qui-decide/",
+      "date": "2026-11-28T11:22:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Qui paie l’addition, et qui décide ?. Focus de la lettre 56 Sur uneIAparjour.fr, toutes les applications s’essaient gratuitement, entièrement ou en partie pour les applications freemium. Quelqu’un paie pourtant, pas toujours les mêmes personnes et pas toujours en euros. Parmi les applications de la semaine, Slack Moji fait le calcul dans notre navigateur et MiniMax Music 3 compose nos chansons sur […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/nexcite",
       "link": "https://www.uneiaparjour.fr/nexcite/",
       "date": "2026-11-27T20:24:00",
@@ -5169,5 +5181,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-11-28T16:29:07"
+  "last_update": "2026-11-29T16:37:03"
 }
