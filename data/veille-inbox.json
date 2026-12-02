@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/amazon-quick",
+      "link": "https://www.uneiaparjour.fr/amazon-quick/",
+      "date": "2026-11-30T21:33:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Amazon Quick. Amazon Quick (https://aws.amazon.com/fr/quick/) est un assistant IA qui recherche, produit des livrables et automatise des tâches depuis une instruction. Génère documents, présentations, tableurs, images et petites applications.Exécute aussi du code Python pour les calculs et l’analyse de données. Adaptation aux usages avec agents, compétences, « flux » et connecteurs (Gmail, Slack, Notion…).",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/openai-aws-reinvent-2026",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01T16:30:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "OpenAI and AWS expand partnership at re:Invent. OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/24096-2",
       "link": "https://www.uneiaparjour.fr/24096-2/",
       "date": "2026-11-29T21:55:00",
@@ -5241,5 +5265,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-11-30T20:38:34"
+  "last_update": "2026-12-02T05:11:49"
 }
