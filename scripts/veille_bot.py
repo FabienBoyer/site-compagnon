@@ -34,6 +34,7 @@ MAX_HTML_ITEMS_PER_MONTH = 100
 # Sources RSS
 RSS_SOURCES = {
     "Une IA par jour": "https://www.uneiaparjour.fr/feed",
+    "Édunum recherche (DNE)": "https://edunumrech.hypotheses.org/feed",
     "Mathix (A. Durand)": "https://mathix.org/linux/feed",
     "OpenAI Blog": "https://openai.com/blog/rss.xml",
     "Google AI": "https://blog.google/technology/ai/rss/",

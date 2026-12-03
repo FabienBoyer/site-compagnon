@@ -60,3 +60,10 @@ veille-outils-ia/**/__pycache__/
 
 # ---- Assistant Hugging Face : depot imbrique, garde hors du site public ----
 chatbot-rag/
+
+# Fichiers de travail locaux poussés par erreur le 29/11/2026 — ne pas re-suivre.
+# Ils restent sur le disque, ils n'ont simplement rien à faire sur un dépôt public.
+PASSATION-CLAUDE.md
+data/veille-inbox-qwen-*.json
+data/veille-inbox-signets-*.json
+data/.veille-exports-traites.txt

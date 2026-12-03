@@ -90,6 +90,15 @@
             background-color: rgba(16, 185, 129, 0.1);
             color: var(--color-success);
         }
+
+        .rule-card-blue::before {
+            background-color: var(--color-blue);
+        }
+
+        .rule-card-blue .rule-icon {
+            background-color: rgba(59, 130, 246, 0.1);
+            color: var(--color-blue);
+        }
     </style>
 </head>
 
@@ -200,14 +209,15 @@
                 </a>
 
                 <!-- Éduscol -->
-                <a href="https://eduscol.education.fr/3915/intelligence-artificielle" target="_blank"
+                <a href="https://eduscol.education.gouv.fr/6702/les-intelligences-artificielles-et-leurs-usages-en-education" target="_blank"
                     class="feature-card resource-card" rel="noopener">
                     <div class="feature-icon feature-icon-blue">
                         <i data-lucide="graduation-cap"></i>
                     </div>
                     <h3 class="feature-title">Éduscol — Dossier IA</h3>
                     <p class="feature-description">
-                        Ressources pédagogiques, scénarios d'usage et cadre de confiance pour l'école.
+                        Le dossier de référence du ministère, mis à jour en décembre 2026 : le cadre d’usage et son
+                        affiche à télécharger, les scénarios Édubase classés par discipline, et les formations.
                     </p>
                     <span class="feature-link">
                         Consulter
@@ -233,14 +243,15 @@
                 </a>
 
                 <!-- Pix -->
-                <a href="https://pix.fr/" target="_blank" class="feature-card resource-card" rel="noopener">
+                <a href="https://pix.fr/intelligence-artificielle/" target="_blank" class="feature-card resource-card" rel="noopener">
                     <div class="feature-icon feature-icon-orange">
                         <i data-lucide="monitor"></i>
                     </div>
                     <h3 class="feature-title">Pix + IA</h3>
                     <p class="feature-description">
-                        Parcours de certification des compétences numériques incluant désormais l'intelligence
-                        artificielle.
+                        Le parcours Pix IA est obligatoire depuis la rentrée 2026 pour tous les élèves de 4e, de 2nde
+                        générale et de 1re année de CAP. Il couvre le fonctionnement des IA génératives, le prompting,
+                        les données personnelles et le regard critique.
                     </p>
                     <span class="feature-link">
                         Consulter
@@ -424,7 +435,7 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-badge">Chapitre 1</span>
-                <h2 class="section-title">Les 3 Règles d'Or</h2>
+                <h2 class="section-title">Les 4 Règles d’Or</h2>
                 <p class="section-subtitle">Résumé du cadre éthique pour protéger vos élèves (et vous-même).</p>
             </div>
 
@@ -441,7 +452,22 @@
                     </p>
                 </div>
 
-                <!-- Règle 2 -->
+                <!-- Règle 2 : niveaux autorisés -->
+                <div class="rule-card rule-card-blue">
+                    <div class="rule-icon">
+                        <i data-lucide="milestone"></i>
+                    </div>
+                    <h3 class="feature-title">Pas d’IA générative avant la 4e</h3>
+                    <p class="feature-description">
+                        Le cadre d’usage du ministère fixe un seuil par niveau. Dans le premier degré, les élèves sont
+                        sensibilisés au fonctionnement de l’IA sans manipuler eux-mêmes d’IA générative. L’usage
+                        pédagogique en classe devient autorisé à partir de la 4e, à condition qu’il reste limité,
+                        expliqué et accompagné par l’enseignant. Au lycée, les élèves peuvent l’utiliser en autonomie,
+                        dans un cadre d’apprentissage que vous définissez explicitement.
+                    </p>
+                </div>
+
+                <!-- Règle 3 -->
                 <div class="rule-card rule-card-orange">
                     <div class="rule-icon">
                         <i data-lucide="eye-off"></i>
@@ -453,7 +479,7 @@
                     </p>
                 </div>
 
-                <!-- Règle 3 -->
+                <!-- Règle 4 -->
                 <div class="rule-card rule-card-green">
                     <div class="rule-icon">
                         <i data-lucide="server"></i>
