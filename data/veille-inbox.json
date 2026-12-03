@@ -1,6 +1,138 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/padlet-arcade",
+      "link": "https://www.uneiaparjour.fr/padlet-arcade/",
+      "date": "2026-12-02T21:57:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Padlet Arcade. Padlet Arcade (https://arcade.padlet.com/) génère des jeux éducatifs interactifs depuis une instruction, un fichier ou un lien. Avec un sujet, un niveau scolaire, ou un fichier ou une adresse (site, vidéo YouTube), trois idées de jeux ou un format parmi dix : choix multiple, mots mêlés, mots croisés, réponse courte, association, tri, séquençage, cartes mémoire, texte […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/godaddy",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "date": "2026-12-02T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How GoDaddy brings OpenAI Daybreak into everyday security work. GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/momentic",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "date": "2026-12-02T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Momentic builds software tests that adapt as products change. Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Bringing dots to more people in ChatGPT. Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/amazon-quick",
+      "link": "https://www.uneiaparjour.fr/amazon-quick/",
+      "date": "2026-11-30T21:33:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Amazon Quick. Amazon Quick (https://aws.amazon.com/fr/quick/) est un assistant IA qui recherche, produit des livrables et automatise des tâches depuis une instruction. Génère documents, présentations, tableurs, images et petites applications.Exécute aussi du code Python pour les calculs et l’analyse de données. Adaptation aux usages avec agents, compétences, « flux » et connecteurs (Gmail, Slack, Notion…).",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/openai-aws-reinvent-2026",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01T16:30:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "OpenAI and AWS expand partnership at re:Invent. OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/24096-2",
+      "link": "https://www.uneiaparjour.fr/24096-2/",
+      "date": "2026-11-29T21:55:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": ". Voltscribe (https://www.voltscribe.com/) transcrit des fichiers audio et vidéo en texte, avec identification des intervenants. Dépôt d’un fichier MP3, MP4, M4A, WAV ou autre, jusqu’à 1 Go. Plus de 60 langues prises en charge, dont le français. Un mode multilingue gère plusieurs langues au sein d’un même fichier. Ponctuation, majuscules, paragraphes et chiffres sont mis en […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/netomi-2026",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30T08:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Netomi unlocks the agentic web for the enterprise. Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "People must remain in control of the future. OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "date": "2026-11-30T17:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How agents are reshaping software engineering. Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30T15:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "We're rolling out a new model training control for Search Services History.. Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/qui-paie-laddition-et-qui-decide",
       "link": "https://www.uneiaparjour.fr/qui-paie-laddition-et-qui-decide/",
       "date": "2026-11-28T11:22:00",
@@ -5181,5 +5313,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-11-29T16:37:03"
+  "last_update": "2026-12-03T09:35:54"
 }
