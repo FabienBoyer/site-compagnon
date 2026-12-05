@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/le-temps-quil-faut",
+      "link": "https://www.uneiaparjour.fr/le-temps-quil-faut/",
+      "date": "2026-12-05T12:20:18",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Le temps qu’il faut. Focus de la lettre 57 Cette semaine, l’actualité de l’IA a encore filé. Quatre ans après l’arrivée grand public de ChatGPT, elle reste aussi riche. Deux avatars IA accessibles en visioconférence ont cumulé plus d’un million de conversations en deux semaines, alors que ces échanges peuvent servir à entraîner le modèle. Une alerte sur le […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/offlaneai",
+      "link": "https://www.uneiaparjour.fr/offlaneai/",
+      "date": "2026-12-04T22:34:41",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "OfflaneAI. OfflaneAI (https://offlaneai.com/fr/) regroupe 50 outils gratuits dans le navigateur, dont 18 utilisent un modèle d’IA exécuté sur l’appareil, sans envoi des fichiers. Liens directs des outils avec IA : Modèles utilisés : ISNet, MODNet, BiRefNet-lite, LaMa, MI-GAN, Real-ESRGAN, YuNet, GFPGAN, SCUNet, Whisper, Silero VAD, Supertonic, DeepFilterNet3, RNNoise, MDX-Net, Spleeter, PaddleOCR…",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/llm-sonify",
+      "link": "https://www.uneiaparjour.fr/llm-sonify/",
+      "date": "2026-12-03T21:07:11",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "llm-sonify. llm-sonify (https://sonify.mattdeeds.com/ et documentation : https://github.com/mattdeeds/llm-sonify) fait entendre le fonctionnement d’un petit modèle de langage en jouant chaque token (jeton) généré comme un son. Le modèle Qwen3-0.6B est chargé et exécuté dans le navigateur. Le texte saisi ne quitte pas l’ordinateur. Après « Load the model », le modèle poursuit le texte saisi sur 32, […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/voltscribe",
+      "link": "https://www.uneiaparjour.fr/voltscribe/",
+      "date": "2026-11-29T21:55:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Voltscribe. Voltscribe (https://www.voltscribe.com/) transcrit des fichiers audio et vidéo en texte, avec identification des intervenants. Dépôt d’un fichier MP3, MP4, M4A, WAV ou autre, jusqu’à 1 Go. Plus de 60 langues prises en charge, dont le français. Un mode multilingue gère plusieurs langues au sein d’un même fichier. Ponctuation, majuscules, paragraphes et chiffres sont mis en […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Sierra completes 3 months of work in 2 days with Codex. Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://edunumrech.hypotheses.org/17417",
       "link": "https://edunumrech.hypotheses.org/17417",
       "date": "2026-11-18T08:59:16",
@@ -5493,5 +5553,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-04T16:31:11"
+  "last_update": "2026-12-05T16:41:15"
 }
