@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/doc-maker",
+      "link": "https://www.uneiaparjour.fr/doc-maker/",
+      "date": "2026-12-05T22:31:38",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Doc Maker. Doc Maker (https://docmaker.ai/) génère des documents depuis une instruction, un modèle ou des fichiers importés, avec édition possible. Rapports, guides, comptes rendus, guides d’étude, notes de recherche, lettres… Le brouillon comprend titres, paragraphes, listes et tableaux sur plusieurs pages. Le document reste modifiable directement dans l’éditeur.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/le-temps-quil-faut",
       "link": "https://www.uneiaparjour.fr/le-temps-quil-faut/",
       "date": "2026-12-05T12:20:18",
@@ -5553,5 +5565,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-05T16:41:15"
+  "last_update": "2026-12-06T16:42:06"
 }
