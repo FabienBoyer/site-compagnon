@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/llm-os",
+      "link": "https://www.uneiaparjour.fr/llm-os/",
+      "date": "2026-12-06T21:56:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "LLM.OS. LLM.OS (https://tesseracted.com/experiments-llm-os/) fait tourner un petit modèle de langage directement dans un onglet du navigateur, sous forme de terminal de discussion. Choix entre 4 modèles Qwen open source (Qwen3.5-2B, Qwen3-1.7B, Qwen3.5-0.8B, Qwen3-0.6B), de 0,40 à 1,28 Go téléchargés une seule fois puis conservés dans le navigateur. Calcul sur le processeur de l’ordinateur, sans serveur.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "date": "2026-12-07T18:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Join Google and Kaggle’s new AI Evaluation Intensive. Abstract intersecting boxes",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/doc-maker",
       "link": "https://www.uneiaparjour.fr/doc-maker/",
       "date": "2026-12-05T22:31:38",
@@ -5565,5 +5589,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-06T16:42:06"
+  "last_update": "2026-12-07T21:10:33"
 }
