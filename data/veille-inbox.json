@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "key": "https://mathix.org/linux/archives/23081",
+      "link": "https://mathix.org/linux/archives/23081",
+      "date": "2026-12-10T18:20:01",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Compeval : Evaluer autrement. Bonjour à toutes et tous! Voici un gros gros projet qui aboutit enfin. La réflexion avait commencé il y a un peu plus d’un an, parfois le travail prend du temps… beaucoup de temps, et là j’ai sauté le pas. Bref, j’ai donc conçu un programme qui : permet d’évaluation par compétence (il y a […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/investing-in-san-francisco-housing",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-10T15:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Investing in San Francisco. OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/honoring-human-rights-defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10T14:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Honoring human rights defenders. On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/policies/au-privacy-information",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "date": "2026-12-10T12:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Additional privacy information for Australian users. Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10T08:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Reconstructing molecular structures with AI. OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10T17:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "New updates to SynthID Detector. Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "date": "2026-12-10T17:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Search Live adds new visual responses for your voice conversations.. Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/muse",
       "link": "https://www.uneiaparjour.fr/muse/",
       "date": "2026-12-08T22:30:02",
@@ -5721,5 +5805,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-09T22:55:57"
+  "last_update": "2026-12-11T00:51:45"
 }
