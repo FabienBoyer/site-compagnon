@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/bandes-dessinees-de-gemini-notebook",
+      "link": "https://www.uneiaparjour.fr/bandes-dessinees-de-gemini-notebook/",
+      "date": "2026-12-11T22:38:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Bandes dessinées de Gemini Notebook. « Bandes dessinées » de Gemini Notebook (https://notebook.google.com/) transforme les sources d’un notebook en bande dessinée, narrative ou explicative. Dans le panneau Studio, « Bandes dessinées » ouvre les réglages : style visuel (Par défaut, Aquarelle, Kawaii, Fantastique), langue, format, longueur, choix des sources et champ libre pour l’instruction.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11T19:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Introducing GPT‑6.3 Astra. We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs. Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://mathix.org/linux/archives/23081",
       "link": "https://mathix.org/linux/archives/23081",
       "date": "2026-12-10T18:20:01",
@@ -5805,5 +5841,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-11T00:51:45"
+  "last_update": "2026-12-12T00:58:13"
 }
