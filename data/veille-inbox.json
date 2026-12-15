@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/google-search-live",
+      "link": "https://www.uneiaparjour.fr/google-search-live/",
+      "date": "2026-12-12T21:09:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Google Search Live. Search Live (appli Google sur Android et iOS, documentation : https://support.google.com/websearch/answer/16329036?hl=fr&co=GENIE.Platform%3DAndroid) permet les conversations orales avec possibilité de montrer à l’écran ce que l’on voit via sa caméra. Grâce au modèle Gemini 4, affiche des réponses visuelles sur l’écran en complément de la conversation vocale.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://www.uneiaparjour.fr/subir-lautomatisation",
+      "link": "https://www.uneiaparjour.fr/subir-lautomatisation/",
+      "date": "2026-12-12T17:21:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Subir l’automatisation ?. Focus de la lettre 58 Cette semaine, en testant ibou, je suis tombé sur une citation de moi dans les résultats. J’y parlais du choix des applications en lien avec uneIAparjour. Je n’ai jamais prononcé ces mots, même s’ils étaient plausibles. Elle était présentée comme la mienne, sur un site tiers, clairement généré automatiquement : […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/norad-tracks-santa-2026",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-14T20:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”. Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/meet-skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14T18:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Meet Skydive. Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/preserving-human-understanding",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14T12:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Preserving human understanding in the age of superintelligence. OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/is-insurance-the-answer",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-14T18:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Is insurance the answer?. Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/mixi-codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-14T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How teams across MIXI build software with Codex. MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Ollive AI keeps agents in check with the Decisions API and Codex. Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/bandes-dessinees-de-gemini-notebook",
       "link": "https://www.uneiaparjour.fr/bandes-dessinees-de-gemini-notebook/",
       "date": "2026-12-11T22:38:00",
@@ -5841,5 +5937,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-12T00:58:13"
+  "last_update": "2026-12-15T04:14:25"
 }
