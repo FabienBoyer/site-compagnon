@@ -1,6 +1,126 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/ptero",
+      "link": "https://www.uneiaparjour.fr/ptero/",
+      "date": "2026-12-14T22:15:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Ptero. Ptero (https://ptero.pro/ zt documentation : https://github.com/Ptero-ai/Ptero) est un chatbot qui donne accès à plusieurs modèles depuis une seule interface, avec recherche web intégrée. Un menu permet de passer d’un modèle à l’autre dans la discussion : 6 modèles gratuits (Inkling 2 Mini par défaut, Agnes 3.0 Flash, Agnes 2.5 Flash, SenseNova 6.8 Flash Lite, Llama […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://mathix.org/linux/archives/23105",
+      "link": "https://mathix.org/linux/archives/23105",
+      "date": "2026-12-14T06:30:06",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "L’animation Roues dentées & un exerciseur sur l’arithmétique. Bonjour à toutes et tous! Ça faisait quelques temps que cette animation n’avait pas été mise à jour, c’est chose faite avec l’IA. C’est sûr que l’IA fait de sérieux bond en avant en terme de code et d’efficacité. Et surtout j’ai pu intégrer un générateur de fiche d’exercices sur les engrenages. La difficulté des […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/the-judgement-bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "date": "2026-12-15T18:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "The judgement bubble. Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/dynamic-weird-machine-programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15T18:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Dynamic Weird Machine Programming. OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/enterprise-ai-in-2027",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "date": "2026-12-15T06:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "AI use is accelerating. So is the gap between companies.. Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "date": "2026-12-15T08:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How Meesho lets AI clear low-risk pull requests. Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "date": "2026-12-15T18:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "A more helpful creative agent in Google Flow. a video showing the flow launch film",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "date": "2026-12-15T17:30:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How Gemini 4 is helping scientists accelerate their research. Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "date": "2026-12-15T15:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How scientists really use AI, according to new data. Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "date": "2026-12-15T14:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "3 things we learned from 60 million AI interactions. Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/google-search-live",
       "link": "https://www.uneiaparjour.fr/google-search-live/",
       "date": "2026-12-12T21:09:00",
@@ -5937,5 +6057,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-15T04:14:25"
+  "last_update": "2026-12-16T03:19:39"
 }
