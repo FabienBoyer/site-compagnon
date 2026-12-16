@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "date": "2026-12-16T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How Deutsche Telekom turns conversation into connection. Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "date": "2026-12-16T16:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Advancing frontier cyber defense with Gemini Titanium. Gemini Titanium logo on a metallic blue background",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/ptero",
       "link": "https://www.uneiaparjour.fr/ptero/",
       "date": "2026-12-14T22:15:00",
@@ -6057,5 +6081,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-16T03:19:39"
+  "last_update": "2026-12-16T18:30:53"
 }
