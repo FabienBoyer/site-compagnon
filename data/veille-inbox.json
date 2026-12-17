@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://openai.com/business/customer-stories/perfectted",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "date": "2026-12-17T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "PerfectTed is making AI everyone’s advantage. Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "date": "2026-12-16T00:00:00",
@@ -6081,5 +6093,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-16T18:30:53"
+  "last_update": "2026-12-17T14:44:47"
 }
