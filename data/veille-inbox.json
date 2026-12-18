@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://openai.com/index/global-post-election-report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "date": "2026-12-17T17:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Global post-election report. OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/business/customer-stories/perfectted",
       "link": "https://openai.com/business/customer-stories/perfectted",
       "date": "2026-12-17T00:00:00",
@@ -6093,5 +6105,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-17T14:44:47"
+  "last_update": "2026-12-18T14:30:15"
 }
