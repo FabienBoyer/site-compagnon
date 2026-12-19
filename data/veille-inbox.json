@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "key": "https://openai.com/index/human-oversight-of-ai-research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "date": "2026-12-18T11:30:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Staying in the loop: Measuring human oversight of agent-mediated AI research. OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/how-we-built-intelligent-ui",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18T08:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How we built Intelligent UI in ChatGPT. Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/introducing-gpt-live-1-2",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18T08:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Introducing GPT-Live-1.2 with full-duplex video. GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "date": "2026-12-18T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "How a small wealth firm puts ChatGPT, Codex, and dots to work. Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/qodo",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "date": "2026-12-18T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Qodo reviews code 1.5x as fast with 50% fewer tokens. GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/faster-inference-with-etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "From better models to faster inference with Etched. OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "date": "2026-12-18T16:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Google’s 2026 year in review: Research breakthroughs for the agentic era. Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/index/global-post-election-report",
       "link": "https://openai.com/index/global-post-election-report",
       "date": "2026-12-17T17:00:00",
@@ -6105,5 +6189,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-18T14:30:15"
+  "last_update": "2026-12-19T13:42:38"
 }
