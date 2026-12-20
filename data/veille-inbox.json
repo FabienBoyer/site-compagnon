@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://mathix.org/linux/archives/23138",
+      "link": "https://mathix.org/linux/archives/23138",
+      "date": "2026-12-20T09:44:46",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Mise à jour de l’exerciseur statistix. Bonjour à toutes et tous! Petite évolution sur l’exerciseur, il y aura la lecture aussi de diagramme en barres ou circulaire ! Désormais, l’outil demandera le traitement de trois situations statistiques! Toujours à la même adresse ! https://mathix.org/statistix",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/index/human-oversight-of-ai-research",
       "link": "https://openai.com/index/human-oversight-of-ai-research",
       "date": "2026-12-18T11:30:00",
@@ -6189,5 +6201,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-19T13:42:38"
+  "last_update": "2026-12-20T13:56:14"
 }
