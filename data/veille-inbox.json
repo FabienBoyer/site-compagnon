@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "key": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "date": "2026-12-22T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Opening an OpenAI Office in Canada. OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-21T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3. With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak. Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "date": "2026-12-21T16:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "70 of our most helpful tips and prompts of 2026. Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/index/voyager",
       "link": "https://openai.com/index/voyager",
       "date": "2026-12-21T14:00:00",
@@ -6237,5 +6285,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-21T17:24:09"
+  "last_update": "2026-12-22T15:25:32"
 }
