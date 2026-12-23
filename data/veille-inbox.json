@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "key": "https://mathix.org/linux/archives/23144",
+      "link": "https://mathix.org/linux/archives/23144",
+      "date": "2026-12-23T09:19:34",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Grosse mise à jour du générateur de pixel Art!. Et bien là je suis bluffé, j’ai changé d’IA pour tester Deepseek, je mets 10€ pour tester ce que ça donne. Et ça décoiffe, bon, niveau RGPD là on est sur une IA chinoise dont on ne sait rien du traitement des données, si ce n’est qu’elles serviront d’entraînement. Donc, là pas de scan de […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/chatgpt-financial-services-updates",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-22T19:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra. Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/openai-safety-cases-update",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-22T12:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "An update on OpenAI’s approach to safety cases. OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://openai.com/index/opening-an-openai-office-in-canada",
       "link": "https://openai.com/index/opening-an-openai-office-in-canada",
       "date": "2026-12-22T00:00:00",
@@ -6285,5 +6321,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-22T15:25:32"
+  "last_update": "2026-12-23T15:20:48"
 }
