@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/mr-note",
+      "link": "https://www.uneiaparjour.fr/mr-note/",
+      "date": "2026-12-22T20:51:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "MR Note. MR Note (https://mr-note.com/fr/ et documentation : https://github.com/mrnote-ai/MRNote) réunit documents, tableurs, présentations, PDF et code dans un espace de travail en ligne, avec assistant IA pour créer et modifier les fichiers. Une réponse du chatbot peut être transférée dans un document, après validation, puis transformée en présentation avec notes (18 diapos lors du test).",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/animating-worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Animating worlds. A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23T00:00:00",
+      "source": "OpenAI Blog",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "A Sonnet for Another Machine. OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://mathix.org/linux/archives/23144",
       "link": "https://mathix.org/linux/archives/23144",
       "date": "2026-12-23T09:19:34",
@@ -6321,5 +6357,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-23T15:20:48"
+  "last_update": "2026-12-24T15:14:40"
 }
