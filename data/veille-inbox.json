@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://mathix.org/linux/archives/23157",
+      "link": "https://mathix.org/linux/archives/23157",
+      "date": "2026-12-28T17:47:57",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Vous connaissez le PaniniMaths ?. L’idée de Fabien Boyer Tout part d’un post de Fabien Boyer (un compte à suivre sur X ) qui présente un album de cartes collectionner hyper riche sous la forme de carte Panini. Franchement c’est une idée hyper brillante ! https://fabienboyer.github.io/college/album De mon côté Bon moi, je voulais ajouter des cartes, et mon quotas d’IA […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/mr-note",
       "link": "https://www.uneiaparjour.fr/mr-note/",
       "date": "2026-12-22T20:51:00",
@@ -6357,5 +6369,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-24T15:14:40"
+  "last_update": "2026-12-28T18:19:03"
 }
