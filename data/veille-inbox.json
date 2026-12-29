@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/zcad",
+      "link": "https://www.uneiaparjour.fr/zcad/",
+      "date": "2026-12-28T21:04:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "zCAD. zCAD (https://zcad.ai/) génère des pièces et des assemblages 3D modifiables depuis une instruction ou une image de référence. Le modèle s’affiche avec ses cotes : vues orientables, mesure, coupe et vue éclatée. Des modifications sont possibles par le chat. Export STEP ou STL, partage du projet ou reprise dans zCAD Online, l’outil de CAO en […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://mathix.org/linux/archives/23157",
       "link": "https://mathix.org/linux/archives/23157",
       "date": "2026-12-28T17:47:57",
@@ -6369,5 +6381,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-28T18:19:03"
+  "last_update": "2026-12-29T16:04:43"
 }
