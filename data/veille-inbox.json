@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/examo",
+      "link": "https://www.uneiaparjour.fr/examo/",
+      "date": "2026-12-29T20:32:00",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Examo. Examo (https://examo.ai/) génère des présentations depuis un sujet, des notes ou un document et transforme des cours en supports de révision. Supports importés : PDF, diapositives, vidéos YouTube, pages web ou cours enregistrés. L’outil propose résumés, fiches, cartes mentales, quiz, jeux et vidéos explicatives. Le chatbot-« tuteur » Loki répond aux questions à partir du cours ou […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "date": "2026-12-29T15:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "60 of our biggest announcements in 2026. Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
+      "key": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "date": "2026-12-29T15:00:00",
+      "source": "Google AI",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "The latest AI news we announced in December 2026. Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/zcad",
       "link": "https://www.uneiaparjour.fr/zcad/",
       "date": "2026-12-28T21:04:00",
@@ -6381,5 +6417,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-29T16:04:43"
+  "last_update": "2026-12-30T15:39:58"
 }
