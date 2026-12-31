@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://mathix.org/linux/archives/23182",
+      "link": "https://mathix.org/linux/archives/23182",
+      "date": "2026-12-31T09:58:58",
+      "source": "Mathix (A. Durand)",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "Un seul matériel, une multitude de leviers. Enseigner avec des jetons.. « Voilà 20 ans que j’enseigne. Il est temps de faire un vrai pas de côté. Loin de l’effervescence du quotidien, sans concession mais sans excès non plus. Où sont les blocages ? Où sont les écueils qui mettent les élèves en difficulté encore et encore ? » En en discutant avec Arnaud dans un de nos covoits, une […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://www.uneiaparjour.fr/examo",
       "link": "https://www.uneiaparjour.fr/examo/",
       "date": "2026-12-29T20:32:00",
@@ -6417,5 +6429,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-30T15:39:58"
+  "last_update": "2026-12-31T15:52:38"
 }
