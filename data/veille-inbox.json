@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "key": "https://www.uneiaparjour.fr/tellcad",
+      "link": "https://www.uneiaparjour.fr/tellcad/",
+      "date": "2026-12-31T20:26:28",
+      "source": "Une IA par jour",
+      "origine": "rss",
+      "status": "brut",
+      "raw_text": "TellCAD. TellCAD (https://tellcad.com/) génère depuis une instruction, un croquis ou des documents des modèles 3D, pièce par pièce et modifiables. Avant de construire, l’assistant pose des questions. Instructions et réponses en français, interface en anglais. Curseurs de paramètres, corrections par la discussion, vue éclatée, plans cotés et liste des pièces avec prix estimés. Export STEP, STL, […]",
+      "links": [],
+      "titre": "",
+      "resume": ""
+    },
+    {
       "key": "https://mathix.org/linux/archives/23182",
       "link": "https://mathix.org/linux/archives/23182",
       "date": "2026-12-31T09:58:58",
@@ -6429,5 +6441,5 @@
       "langue_source": "en"
     }
   ],
-  "last_update": "2026-12-31T15:52:38"
+  "last_update": "2027-01-01T16:12:53"
 }
