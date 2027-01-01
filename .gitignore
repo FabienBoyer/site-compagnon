@@ -66,4 +66,5 @@ chatbot-rag/
 PASSATION-CLAUDE.md
 data/veille-inbox-qwen-*.json
 data/veille-inbox-signets-*.json
+data/veille-inbox-rss-*.json
 data/.veille-exports-traites.txt
